@@ -98,9 +98,17 @@ export const councilSessions: CouncilSessionInsert[] = [
     end_date: "2026-10-20",
     is_active: false,
   },
+  {
+    name: "令和8年 第4回 定例会",
+    slug: "r8-4",
+    council_url: "https://www.gikai-adachi.jp/g07_giketsu.asp?kword1=&exp=AND&kword2=&kaigi=2026%2F12%2F01%2C2026%2F12%2F17%2C138&bunrui=&nenfrom=&nento=&kekka=&kensu=100&Sflg=2&smode=3",
+    start_date: "2026-12-01",
+    end_date: "2026-12-17",
+    is_active: false,
+  },
 ];
 
-// 議案データ（足立区議会公式サイト「議案の検索」より取得。令和7年度・令和8年度分、計165件）
+// 議案データ（足立区議会公式サイト「議案の検索」より取得。令和7年度・令和8年度分）
 // bill_type: "bill" = わかりやすい解説の対象、"procedural" = 一覧のみ表示（指定管理者の指定・契約・購入等の事務手続き議案）
 type RealBillSeed = {
   sessionSlug: string;
@@ -320,6 +328,30 @@ export const realBillsSeed: RealBillSeed[] = [
   { sessionSlug: "r8-3", billNumber: "議員提出第4号", name: "固定資産税・都市計画税の軽減措置の継続及び制度の恒久化を求める意見書", publishedAt: "2026-10-20", status: "approved", statusNote: null, billType: "bill" },
   { sessionSlug: "r8-3", billNumber: "議員提出第5号", name: "中・軽度知的障がい者の医療費負担軽減を求める意見書", publishedAt: "2026-10-20", status: "approved", statusNote: null, billType: "bill" },
   { sessionSlug: "r8-3", billNumber: "議員提出第6号", name: "日暮里・舎人ライナーの混雑緩和策に東京都が積極的に取り組むよう強く求める意見書", publishedAt: "2026-10-20", status: "approved", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第108号", name: "令和8年度足立区一般会計補正予算（第5号）", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第109号", name: "令和8年度足立区国民健康保険特別会計補正予算（第3号）", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第110号", name: "令和8年度足立区介護保険特別会計補正予算（第3号）", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第111号", name: "令和8年度足立区後期高齢者医療特別会計補正予算（第2号）", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第112号", name: "足立区総合スポーツセンター条例の一部を改正する条例", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第113号", name: "町区域の変更について", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第114号", name: "足立区の特定の事務を取り扱う郵便局の指定について", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第115号", name: "足立区廃棄物の処理及び再利用に関する条例の一部を改正する条例", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第116号", name: "足立区教育委員会いじめ重大事態等調査委員会設置条例の一部を改正する条例", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第117号", name: "足立区家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第118号", name: "足立区乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第119号", name: "足立区放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第120号", name: "足立区の一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第121号", name: "足立区職員の給与に関する条例の一部を改正する条例", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第122号", name: "足立区会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "bill" },
+  { sessionSlug: "r8-4", billNumber: "第123号", name: "鹿浜第一小学校全体保全計画にかかる外装改修工事（一期）請負契約", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第124号", name: "足立福祉事務所西部福祉課その他施設大規模改修機械設備工事請負契約", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第125号", name: "六町2号公園整備工事請負契約", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第126号", name: "自動体外式除細動器（AED）の買い替えについて", publishedAt: "2026-12-03", status: "approved", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第127号", name: "足立区知的障がい者大谷田グループホームの指定管理者の指定について", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第128号", name: "足立区立江北公園の一部及び荒川鹿浜橋緑地の一部の指定管理者の指定について", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第129号", name: "足立区関原の森・愛恵まちづくり記念館の指定管理者の指定について", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第130号", name: "足立区まちづくり工房館の指定管理者の指定について", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "procedural" },
+  { sessionSlug: "r8-4", billNumber: "第131号", name: "足立区立保育所の指定管理者の指定について", publishedAt: "2026-12-03", status: "submitted", statusNote: null, billType: "procedural" },
 ];
 
 // 請願・陳情データ（足立区議会公式サイト「請願・陳情の検索」より取得。
@@ -371,6 +403,8 @@ export const realPetitionsSeed: RealBillSeed[] = [
   { sessionSlug: "r8-3", billNumber: "08-29", name: "福祉事務所における生活保護受給者の転居手続に関して標準化を求める陳情", publishedAt: "2026-10-20", status: "in_committee", statusNote: "継続審査中", billType: "petition", committeeName: "厚生委員会" },
   { sessionSlug: "r8-3", billNumber: "08-30", name: "公共の場で野生動物への餌やりや、それに類する行為を禁止し、違反者に罰則を科すことができる条例の制定についての陳情", publishedAt: "2026-10-20", status: "in_committee", statusNote: "継続審査中", billType: "petition", committeeName: "厚生委員会" },
   { sessionSlug: "r8-3", billNumber: "08-31", name: "福祉主導によるグリーンスローモビリティの運用で、全足立区的な移動福祉支援を求める陳情", publishedAt: "2026-10-20", status: "in_committee", statusNote: "継続審査中", billType: "petition", committeeName: "総合交通対策調査特別委員会" },
+  { sessionSlug: "r8-4", billNumber: "08-32", name: "第10期介護保険料の引き上げ抑制と、65歳以上の区民を対象とする生活支援給付制度の創設を求める陳情", publishedAt: "2026-12-03", status: "in_committee", statusNote: "新規付託", billType: "petition", committeeName: "厚生委員会" },
+  { sessionSlug: "r8-4", billNumber: "08-33", name: "保育園待機児童「全国ワースト2位」の解消は、“詰め込み”ではなく、保育士と保育施設を増やすよう求める陳情", publishedAt: "2026-12-03", status: "in_committee", statusNote: "新規付託", billType: "petition", committeeName: "子ども・子育て支援対策調査特別委員会" },
 ];
 
 export function createBills(

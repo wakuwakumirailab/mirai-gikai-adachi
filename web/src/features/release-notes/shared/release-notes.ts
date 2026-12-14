@@ -16,6 +16,11 @@ export type ReleaseNote = {
 
 export const releaseNotes: ReleaseNote[] = [
   {
+    date: "2026-12-15",
+    tag: "データ",
+    text: "令和8年第4回定例会の議案と陳情を掲載しました。",
+  },
+  {
     date: "2026-11-25",
     tag: "データ",
     text: "令和8年第3回定例会の決算、補正予算、条例、意見書などの解説を追加しました。",
